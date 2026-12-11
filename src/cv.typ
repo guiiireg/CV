@@ -55,6 +55,15 @@
   "core" in tags or variant in tags
 }
 
+#let matching-projects = data.projects.filter(
+  entry => entry.visibility == "public" and keep(entry)
+)
+
+#let selected-projects = matching-projects.slice(
+  0,
+  calc.min(2, matching-projects.len()),
+)
+
 #show: resume.with(
   author: name,
   margin: (
@@ -131,31 +140,22 @@
   ]
 )
 
-== Projets
-#project(
-  name: "Code Quest",
-  technologies: ("Java", "Spring Boot", "Angular", "TypeScript", "PostgreSQL", "Docker"),
-  live-url: "https://code-quest-bv1.pages.dev",
-  repo-url: "https://github.com/guiiireg/code-quest",
-  details: [
-    - Développement d'une plateforme d'apprentissage gamifiée avec éditeur de code intégré.
-    - Conception d'une API REST avec authentification JWT et gestion des droits d'accès.
-    - Implémentation d'un système de quêtes, de niveaux et de progression persistante.
-  ],
-)
+#if selected-projects.len() > 0 [
+  == Projets
 
-
-#project(
-  name: "PHP E-Commerce",
-  technologies: ("PHP", "MySQL", "PDO", "HTML", "CSS"),
-  live-url: "https://guireg.alwaysdata.net",
-  repo-url: "https://github.com/guiiireg/php-e-commerce",
-  details: [
-    - Développement d'une boutique en ligne avec catalogue, recherche et panier persistant.
-    - Implémentation de transactions SQL pour gérer les stocks et les paiements simulés.
-    - Conception d'un back-office avec gestion des utilisateurs, articles et factures.
-  ],
-)
+  #for entry in selected-projects {
+    project(
+      name: entry.name,
+      technologies: entry.technologies,
+      live-url: entry.at("demo", default: none),
+      repo-url: entry.repo,
+      details: [
+        #text(size: 9pt)[#date-range(entry.start, entry.end)]
+        #list(..entry.bullets.map(bullet => [#bullet]))
+      ],
+    )
+  }
+]
 
 == Formation
 #edu(
