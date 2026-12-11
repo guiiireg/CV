@@ -28,6 +28,28 @@
 
 #let phone = private-data.at("phone", default: none)
 
+#let format-date(value) = {
+  if value == none {
+    return "En cours"
+  }
+
+  let months = (
+    "Janvier", "Février", "Mars", "Avril",
+    "Mai", "Juin", "Juillet", "Août",
+    "Septembre", "Octobre", "Novembre", "Décembre",
+  )
+
+  let parts = value.split("-")
+  let year = parts.at(0)
+  let month = int(parts.at(1))
+
+  months.at(month - 1) + " " + year
+}
+
+#let date-range(start, end) = {
+  format-date(start) + " - " + format-date(end)
+}
+
 #show: resume.with(
   author: name,
   margin: (
@@ -69,28 +91,19 @@
   [#profile]
 )
 
-== Expériences Professionnelles
-#exp(
-  role: "Créateur de contenu",
-  date: "Février 2026 - En cours",
-  organization: "YouTube",
-  location: "Nantes, FR",
-  details: [
-    - Développement d'applications en direct auprès d'une *communauté de 120 abonnés*.
-    - Création de contenus techniques et analyse de l'actualité informatique.
-  ],
-)
+== Expériences professionnelles
 
-#exp(
-  role: "Stagiaire Automatisation n8n",
-  date: "Novembre 2025 - Février 2026",
-  organization: "Florent Tatin (Freelance)",
-  location: "Nantes, FR",
-  details: [
-    - Développement de *3 workflows* d'automatisation répondant à des besoins métiers.
-    - Livraison de solutions auprès de *2 clients* et adaptation à leurs besoins.
-  ],
-)
+#for entry in data.experience {
+  exp(
+    role: entry.role,
+    date: date-range(entry.start, entry.end),
+    organization: entry.organization,
+    location: entry.location,
+    details: list(
+      ..entry.bullets.map(bullet => [#bullet])
+    ),
+  )
+}
 
 == Compétences
 #pad(
