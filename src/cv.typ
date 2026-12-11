@@ -25,12 +25,17 @@
 #header(
   name: name,
   contacts: (
+   ("tel:" + phone.replace(" ", ""), phone),
    ("mailto:" + email, email),
    (github, "github.com/guiiireg"),
    (linkedin, "linkedin.com/in/guireg-nael"),
    (personal-site, "guireg.me"),
   )
 )
+
+#align(center)[
+  #text(size: 14pt, weight: "bold")[#job-title]
+]
 
 == Expériences Professionnelles
 #exp(
@@ -40,7 +45,7 @@
   location: "Nantes, FR",
   details: [
     - Création d'applications devant une *communauté de 120* développeurs.
-    - *Analyse* et création de contenu à portée internatonale.
+    - *Analyse* et création de contenu à portée Internationale.
   ]
 )
 
