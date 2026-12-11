@@ -7,3 +7,48 @@ header:
   linkedin: https://www.linkedin.com/in/guireg-nael
   website: https://guireg.fr
   location: Nantes, France
+
+headline:
+  default:
+    title: Développeur full-stack orienté back-end
+    summary: >
+      Étudiant en troisième année de Bachelor Informatique à Ynov Nantes,
+      spécialisé en développement full-stack et architecture logicielle.
+      Disponible immédiatement pour un stage de 3 mois minimum.
+
+  variants:
+    backend:
+      title: Développeur back-end
+      summary: >
+        Étudiant en troisième année de Bachelor Informatique à Ynov Nantes,
+        intéressé par la conception d'API REST, les bases de données et
+        l'architecture logicielle. Disponible immédiatement pour un stage
+        de 3 mois minimum.
+
+    frontend:
+      title: Développeur front-end
+      summary: >
+        Étudiant en troisième année de Bachelor Informatique à Ynov Nantes,
+        intéressé par le développement d'interfaces web accessibles et
+        responsives. Disponible immédiatement pour un stage de 3 mois minimum.
+
+    java:
+      title: Développeur Java
+      summary: >
+        Étudiant en troisième année de Bachelor Informatique à Ynov Nantes,
+        intéressé par le développement back-end avec Java et Spring Boot.
+        Disponible immédiatement pour un stage de 3 mois minimum.
+
+    php:
+      title: Développeur PHP
+      summary: >
+        Étudiant en troisième année de Bachelor Informatique à Ynov Nantes,
+        intéressé par le développement web en PHP et les bases de données
+        relationnelles. Disponible immédiatement pour un stage de 3 mois minimum.
+
+    systems:
+      title: Développeur logiciel
+      summary: >
+        Étudiant en troisième année de Bachelor Informatique à Ynov Nantes,
+        intéressé par la programmation en C et les systèmes Linux.
+        Disponible immédiatement pour un stage de 3 mois minimum.
