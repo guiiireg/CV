@@ -1,10 +1,10 @@
 #import "@preview/acorn-resume:0.1.0": *
 
-#let name = "Charlie Kelmeckis"
-#let email = "wallflower24@example.com"
-#let github = "https://github.com/wallflower24"
-#let linkedin = "https://www.linkedin.com/in/charlie-kelmeckis"
-#let personal-site = "https://wallflower.me"
+#let name = "Guireg NAEL"
+#let email = "guiregnael@ik.me"
+#let github = "https://github.com/guiiireg"
+#let linkedin = "https://www.linkedin.com/in/guireg-nael"
+#let personal-site = "https://guireg.fr"
 
 #show: resume.with(
   author: name,
@@ -24,9 +24,9 @@
   name: name,
   contacts: (
    ("mailto:" + email, email),
-   (github, "github.com/wallflower24"),
-   (linkedin, "linkedin.com/in/charlie-kelmeckis"),
-   (personal-site, "wallflower.me"),
+   (github, "github.com/guiiireg"),
+   (linkedin, "linkedin.com/in/guireg-nael"),
+   (personal-site, "guireg.me"),
   )
 )
 
