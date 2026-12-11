@@ -1,0 +1,4 @@
+dist/
+srv/private.yaml
+.env
+.cache/
