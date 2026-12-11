@@ -2,9 +2,11 @@
 
 #let name = "Guireg NAEL"
 #let email = "guiregnael@ik.me"
+#let phone = "REDACTED"
 #let github = "https://github.com/guiiireg"
 #let linkedin = "https://www.linkedin.com/in/guireg-nael"
 #let personal-site = "https://guireg.fr"
+#let job-title = "Développeur full-stack orienté back-end"
 
 #show: resume.with(
   author: name,
