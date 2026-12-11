@@ -41,7 +41,10 @@
 #pad(
   top: 0.15em,
   [
-    Étudiant en 3ème année de Bachelor Informatique à Ynov Nantes spécialisé en développement full-stack avec une préférence pour le back-end et les architecture. Je recherche un stage d'une durée de 3 mois minimum pour contribuer au développement de vos applications, disponible dès maintenant.
+    Étudiant en troisième année de Bachelor Informatique à Ynov Nantes,
+    spécialisé en développement full-stack avec un intérêt particulier
+    pour le back-end et l'architecture logicielle. Disponible immédiatement
+    pour un stage de 3 mois minimum.
   ]
 )
 
@@ -52,9 +55,9 @@
   organization: "YouTube",
   location: "Nantes, FR",
   details: [
-    - Création d'applications devant une *communauté de 120* développeurs.
-    - *Analyse* et création de contenu à portée Internationale.
-  ]
+    - Développement d'applications en direct auprès d'une *communauté de 120 abonnés*.
+    - Création de contenus techniques et analyse de l'actualité informatique.
+  ],
 )
 
 #exp(
@@ -63,8 +66,8 @@
   organization: "Florent Tatin (Freelance)",
   location: "Nantes, FR",
   details: [
-    - Développement de workflows d'automatisation n8n pour des clients.
-    - Collaboration avec des clients pour répondre à des besoins concrets.
+    - Développement de *3 workflows* d'automatisation répondant à des besoins métiers.
+    - Livraison de solutions auprès de *2 clients* et adaptation à leurs besoins.
   ],
 )
 
@@ -77,7 +80,7 @@
     *Bases de données:* PostgreSQL, MySQL, SQLite \
     *Outils:* Git, GitHub Actions, Docker, Linux, Figma \
     *Méthodologies:* Agile, Scrum, POO, API REST, Clean Code, tests \
-    *Langues:* Français natif, anglais technique \
+    *Langues:* Français natif, Anglais technique \
   ]
 )
 
