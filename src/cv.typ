@@ -2,13 +2,21 @@
 
 #let data = yaml("cv.yaml")
 
+#let variant = sys.inputs.at("variant", default: "fullstack")
+
+#let headline = data.headline.default + data.headline.variants.at(
+  variant,
+  default: (:),
+)
+
 #let name = data.header.name
 #let email = data.header.email
 #let github = data.header.github
 #let linkedin = data.header.linkedin
 #let personal-site = data.header.website
 
-#let job-title = "Développeur full-stack orienté back-end"
+#let job-title = headline.title
+#let profile = headline.summary
 
 #let private = true
 
@@ -58,12 +66,7 @@
 == Profil
 #pad(
   top: 0.15em,
-  [
-    Étudiant en troisième année de Bachelor Informatique à Ynov Nantes,
-    spécialisé en développement full-stack avec un intérêt particulier
-    pour le back-end et l'architecture logicielle. Disponible immédiatement
-    pour un stage de 3 mois minimum.
-  ]
+  [#profile]
 )
 
 == Expériences Professionnelles
