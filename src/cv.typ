@@ -158,12 +158,22 @@
 ]
 
 == Formation
-#edu(
-  degree: "Bachelor en Développement Informatique",
-  date: "Septembre 2024 - Septembre 2027 (prévu)",
-  institution: "Ynov",
-  location: "Nantes, FR",
-)
+
+#for entry in data.education {
+  let period = date-range(entry.start, entry.end)
+  let suffix = if entry.at("expected", default: false) {
+    " (prévu)"
+  } else {
+    ""
+  }
+
+  edu(
+    degree: entry.degree,
+    date: period + suffix,
+    institution: entry.institution,
+    location: entry.location,
+  )
+}
 
 == Certifications
 #pad(
