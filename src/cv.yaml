@@ -261,3 +261,55 @@ projects:
       - Développement d'un site de présentation responsive pour un bot Discord.
       - Conception d'un catalogue interactif de commandes organisé par catégories.
       - Création de composants réutilisables et d'animations pour enrichir la navigation.
+
+        - id: citydrive-manager
+    name: CityDrive Manager
+    start: "2026-04"
+    end: "2026-08"
+    repo: https://github.com/guiiireg/CityDrive-Manager
+    visibility: private
+    technologies: ["C#", .NET, ASP.NET Core, Entity Framework Core, MySQL, xUnit]
+    tags: [backend, software, csharp, dotnet, database]
+    bullets:
+      - Développement d'une application de gestion de véhicules et de mobilité urbaine.
+      - Conception d'une API REST avec persistance relationnelle via Entity Framework.
+      - Implémentation du calcul des distances, de la simulation du trafic et des tests.
+
+  - id: game-of-life
+    name: Game of Life
+    start: "2025-09"
+    end: "2026-07"
+    repo: https://github.com/guiiireg/tp-python
+    visibility: private
+    technologies: [Python, JSON, unittest, argparse]
+    tags: [software, systems, python, algorithmics, cli]
+    bullets:
+      - Développement d'un moteur de simulation d'automates cellulaires configurable.
+      - Implémentation d'un algorithme de détection automatique des cycles et oscillateurs.
+      - Conception d'une interface terminal interactive avec sauvegarde et tests unitaires.
+
+  - id: mobile-app-api
+    name: Anime Explorer
+    start: "2026-04"
+    end: "2026-08"
+    repo: https://github.com/guiiireg/mobile-app-api
+    visibility: private
+    technologies: [Flutter, Dart, GraphQL, HTTP]
+    tags: [mobile, frontend, flutter, dart, api]
+    bullets:
+      - Contribution au développement d'une application mobile explorant un catalogue d'animes.
+      - Intégration de données provenant de l'API GraphQL publique AniList.
+      - Gestion de la traduction multilingue et mise en cache des contenus traduits.
+
+  - id: unity-platformer
+    name: Platformer 2D
+    start: "2026-02"
+    end: "2026-03"
+    repo: https://github.com/guiiireg/unity-b2-guireg-chlo-
+    visibility: private
+    technologies: ["C#", Unity, URP, WebGL]
+    tags: [gamedev, software, csharp, unity]
+    bullets:
+      - Développement collaboratif d'un jeu de plateforme 2D comprenant trois niveaux.
+      - Implémentation des déplacements, animations et mécaniques de progression.
+      - Intégration des systèmes de collecte et préparation d'un build WebGL.
