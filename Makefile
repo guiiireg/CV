@@ -22,7 +22,7 @@ ifeq ($(filter $(TAGS),$(TAG)),)
 $(error Unknown tag "$(TAG)". Run make tags)
 endif
 
-.PHONY: public private all tags clean
+.PHONY: public private all all-private tags clean check check-private check-all
 
 public: | $(DIST)
 	$(TYPST) compile --input variant=$(TAG) --input private=false $(SRC) $(PUBLIC_PDF)
@@ -42,6 +42,15 @@ all-private:
 
 tags:
 	@./scripts/tags.sh
+
+check: public
+	./scripts/check-ats.sh $(PUBLIC_PDF)
+
+check-private: private
+	./scripts/check-ats.sh $(PRIVATE_PDF)
+
+check-all: all
+	./scripts/check-ats.sh $(foreach tag,$(TAGS),$(DIST)/$(NAME)-$(tag).pdf)
 
 $(DIST):
 	mkdir -p $(DIST)
