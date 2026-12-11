@@ -64,6 +64,8 @@
   calc.min(2, matching-projects.len()),
 )
 
+#let selected-certifications = data.certifications.filter(keep)
+
 #show: resume.with(
   author: name,
   margin: (
@@ -175,11 +177,14 @@
   )
 }
 
-== Certifications
-#pad(
-  top: 0.15em,
-  [
-    - *Responsive Web Design* - freeCodeCamp
-    - *Relational Database* - freeCodeCamp
-  ]
-)
+#if selected-certifications.len() > 0 [
+  == Certifications
+  #pad(
+    top: 0.15em,
+    list(
+      ..selected-certifications.map(cert => [
+        #strong(cert.name) - #cert.organization
+      ])
+    ),
+  )
+]
