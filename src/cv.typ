@@ -57,9 +57,9 @@
 #pad(
   top: 0.15em,
   [
-    *Languages:* JavaScript, Typescript, HTML, CSS, Java, C++, Python \
-    *Frameworks/Libraries:* React, Node.js, Tailwind, Next.js \
-    *Tools/Databases/Platforms:* Git & GitHub, Docker, Linux, Figma, SQLite, MySQL, PostgreSQL \
+    *Langages:* JavaScript, Typescript, HTML, CSS, Java, C++, Python \
+    *Frameworks/Bibliothèques:* React, Node.js, Tailwind, Next.js \
+    *Outils/Bases de données/Sites:* Git & GitHub, Docker, Linux, Figma, SQLite, MySQL, PostgreSQL \
     *Soft Skills:* Autonomie, Rigoureux, Collaboration, Esprit d'équipe \
   ]
 )
