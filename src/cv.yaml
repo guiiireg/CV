@@ -52,3 +52,26 @@ headline:
         Étudiant en troisième année de Bachelor Informatique à Ynov Nantes,
         intéressé par la programmation en C et les systèmes Linux.
         Disponible immédiatement pour un stage de 3 mois minimum.
+
+experience:
+  - id: youtube-2026
+    role: Créateur de contenu
+    organization: YouTube
+    location: Nantes, France
+    start: "2026-02"
+    end: null
+    tags: [core]
+    bullets:
+      - Développement d'applications en direct auprès d'une communauté de 120 abonnés.
+      - Création de contenus techniques et analyse de l'actualité informatique.
+
+  - id: n8n-2025
+    role: Stagiaire Automatisation n8n
+    organization: Florent Tatin (Freelance)
+    location: Nantes, France
+    start: "2025-11"
+    end: "2026-02"
+    tags: [core]
+    bullets:
+      - Développement de 3 workflows d'automatisation répondant à des besoins métiers.
+      - Livraison de solutions auprès de 2 clients et adaptation à leurs besoins.
