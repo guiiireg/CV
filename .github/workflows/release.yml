@@ -34,7 +34,7 @@ jobs:
             --verify-tag \
             --generate-notes
 
-    container-publish:
+  container-publish:
     needs: validate
     runs-on: ubuntu-24.04
 
