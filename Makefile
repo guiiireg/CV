@@ -1,3 +1,6 @@
+SOURCE_DATE_EPOCH ?= $(shell git log -1 --format=%ct)
+export SOURCE_DATE_EPOCH
+
 .DEFAULT_GOAL := public
 
 TYPST := typst
@@ -66,6 +69,16 @@ check-private: private
 
 check-all: all
 	./scripts/check-ats.sh $(foreach tag,$(TAGS),$(DIST)/$(NAME)-$(tag).pdf)
+
+.PHONY: check-reproducible
+
+check-reproducible: check-all
+	@set -e; \
+	manifest=$$(mktemp); \
+	trap 'rm -f "$$manifest"' EXIT; \
+	sha256sum $(foreach tag,$(TAGS),$(DIST)/$(NAME)-$(tag).pdf) > "$$manifest"; \
+	$(MAKE) all; \
+	sha256sum -c "$$manifest"
 
 $(DIST):
 	mkdir -p $(DIST)

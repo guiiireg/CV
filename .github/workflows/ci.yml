@@ -60,10 +60,10 @@ jobs:
           make --version
           test ! -e src/private.yaml
 
-      - name: Build and validate public resumes
+      - name: Build and validate reproducible resumes
         run: |
           make clean
-          make check-all
+          make check-reproducible
 
       - name: Upload resumes
         uses: actions/upload-artifact@v7
