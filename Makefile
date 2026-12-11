@@ -5,7 +5,10 @@ SRC := src/main.typ
 DIST := dist
 NAME := Guireg_NAEL_CV
 
-TAGS := fullstack backend frontend java php systems
+TAGS := $(shell ./scripts/tags.sh)
+ifneq ($(.SHELLSTATUS),0)
+$(error Failed to load variants from YAML)
+endif
 TAG ?= fullstack
 
 PUBLIC_PDF := $(DIST)/$(NAME)-$(TAG).pdf
@@ -38,7 +41,7 @@ all-private:
 	done
 
 tags:
-	@printf '%s\n' $(TAGS)
+	@./scripts/tags.sh
 
 $(DIST):
 	mkdir -p $(DIST)
