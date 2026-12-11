@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-check:
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Install Typst
+        uses: typst-community/setup-typst@v5
+        with:
+          typst-version: "0.15.1"
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils fonts-crosextra-carlito
+
+      - name: Verify environment
+        run: |
+          typst --version
+          yq --version
+          make --version
+          test ! -e src/private.yaml
+
+      - name: Build and validate public resumes
+        run: |
+          make clean
+          make check-all
+
+      - name: Upload resumes
+        uses: actions/upload-artifact@v7
+        with:
+          name: public-resumes
+          path: |
+            dist/Guireg_NAEL_CV-*.pdf
+            !dist/*-private.pdf
+          if-no-files-found: error
+          retention-days: 7
