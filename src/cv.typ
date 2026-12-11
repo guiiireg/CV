@@ -50,6 +50,11 @@
   format-date(start) + " - " + format-date(end)
 }
 
+#let keep(entry) = {
+  let tags = entry.at("tags", default: ())
+  "core" in tags or variant in tags
+}
+
 #show: resume.with(
   author: name,
   margin: (
@@ -109,12 +114,20 @@
 #pad(
   top: 0.15em,
   [
-    *Langages:* JavaScript, Typescript, Java, C, PHP, Python, HTML, CSS, SQL \
-    *Frameworks:* Angular, Spring Boot, React, Next.js, Tailwind CSS \
-    *Bases de données:* PostgreSQL, MySQL, SQLite \
-    *Outils:* Git, GitHub Actions, Docker, Linux, Figma \
-    *Méthodologies:* Agile, Scrum, POO, API REST, Clean Code, tests \
-    *Langues:* Français natif, Anglais technique \
+    #for group in data.skills {
+      let selected = group.items.filter(keep)
+      let names = selected.map(item => item.name)
+
+      if names.len() > 0 {
+        [
+          #strong(group.category + ":") #names.join(", ")
+          #linebreak()
+        ]
+      }
+    }
+    #strong("Langues:") #data.languages.map(
+      lang => lang.name + " " + lower(lang.level)
+    ).join(", ")
   ]
 )
 
