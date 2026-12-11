@@ -1,12 +1,24 @@
 #import "@preview/acorn-resume:0.1.0": *
 
-#let name = "Guireg NAEL"
-#let email = "guiregnael@ik.me"
-#let phone = "REDACTED"
-#let github = "https://github.com/guiiireg"
-#let linkedin = "https://www.linkedin.com/in/guireg-nael"
-#let personal-site = "https://guireg.fr"
+#let data = yaml("cv.yaml")
+
+#let name = data.header.name
+#let email = data.header.email
+#let github = data.header.github
+#let linkedin = data.header.linkedin
+#let personal-site = data.header.website
+
 #let job-title = "Développeur full-stack orienté back-end"
+
+#let private = true
+
+#let private-data = if private {
+  yaml("private.yaml")
+} else {
+  (:)
+}
+
+#let phone = private-data.at("phone", default: none)
 
 #show: resume.with(
   author: name,
@@ -22,17 +34,23 @@
   )
 )
 
-#header(
-  name: name,
-  contacts: (
-   ("tel:" + phone.replace(" ", ""), phone),
-   ("mailto:" + email, email),
-   (github, "github.com/guiiireg"),
-   (linkedin, "linkedin.com/in/guireg-nael"),
-   (personal-site, "guireg.fr"),
-  )
+#let public-contacts = (
+  ("mailto:" + email, email),
+  (github, "github.com/guiiireg"),
+  (linkedin, "linkedin.com/in/guireg-nael"),
+  (personal-site, "guireg.fr"),
 )
 
+#let contacts = if phone != none {
+  (("tel:" + phone.replace(" ", ""), phone),) + public-contacts
+} else {
+  public-contacts
+}
+
+#header(
+  name: name,
+  contacts: contacts,
+)
 #align(center)[
   #text(size: 14pt, weight: "bold")[#job-title]
 ]
