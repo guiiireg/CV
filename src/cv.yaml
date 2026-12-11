@@ -313,3 +313,15 @@ projects:
       - Développement collaboratif d'un jeu de plateforme 2D comprenant trois niveaux.
       - Implémentation des déplacements, animations et mécaniques de progression.
       - Intégration des systèmes de collecte et préparation d'un build WebGL.
+
+education:
+  - id: ynov-bachelor
+    degree: Bachelor en Développement Informatique
+    institution: Ynov Nantes Campus
+    location: Nantes, France
+    start: "2024-09"
+    end: "2027-09"
+    expected: true
+    tags: [core]
+    bullets:
+      - Titre RNCP niveau 6 - Concepteur Développeur d'Applications.
