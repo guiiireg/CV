@@ -88,20 +88,11 @@
   ],
 )
 
-== Education
+== Formation
 #edu(
-  degree: "Master of Science in Computer Science",
-  date: "Sep 2023 - May 2025",
-  institution: "Stanford University",
-  gpa: "3.85",
-  location: "Stanford, CA",
-)
-
-#edu(
-  degree: "Bachelor of Science in Computer Science",
-  date: "Aug 2019 - May 2023",
-  institution: "University of California, Berkeley",
-  gpa: "3.72",
-  location: "Berkeley, CA",
+  degree: "Bachelor en Développement Informatique",
+  date: "Septembre 2024 - Septembre 2027 (prévu)",
+  institution: "Ynov",
+  location: "Nantes, FR",
 )
 
