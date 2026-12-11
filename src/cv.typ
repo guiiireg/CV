@@ -114,3 +114,12 @@
   institution: "Ynov",
   location: "Nantes, FR",
 )
+
+== Certifications
+#pad(
+  top: 0.15em,
+  [
+    - *Responsive Web Design* - freeCodeCamp
+    - *Relational Database* - freeCodeCamp
+  ]
+)
