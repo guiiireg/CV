@@ -1,4 +1,4 @@
 dist/
-srv/private.yaml
+src/private.yaml
 .env
 .cache/
