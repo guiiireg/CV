@@ -325,3 +325,15 @@ education:
     tags: [core]
     bullets:
       - Titre RNCP niveau 6 - Concepteur Développeur d'Applications.
+
+
+certifications:
+  - id: fcc-responsive-web-design
+    name: Responsive Web Design
+    organization: freeCodeCamp
+    tags: [frontend, fullstack, web, html, css]
+
+  - id: fcc-relational-database
+    name: Relational Database
+    organization: freeCodeCamp
+    tags: [backend, fullstack, database, sql, java, php]
