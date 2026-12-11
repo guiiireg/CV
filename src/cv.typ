@@ -64,27 +64,29 @@
   ]
 )
 
-== Projects
+== Projets
 #project(
-  name: "CodeCollab",
-  technologies: ("React", "Node.js", "WebSocket", "MongoDB"),
-  live-url: "https://codecollab-demo.com",
-  repo-url: "https://github.com/wallflower24/codecollab",
+  name: "Code Quest",
+  technologies: ("Java", "Spring Boot", "Angular", "TypeScript", "PostgreSQL", "Docker"),
+  live-url: "https://code-quest-bv1.pages.dev",
+  repo-url: "https://github.com/guiiireg/code-quest",
   details: [
-    - Real-time collaborative code editor with syntax highlighting and live cursor tracking
-    - Supports 10+ programming languages with integrated code execution sandbox
-    - Handles 1000+ concurrent users with optimized WebSocket architecture
+    - Développement d'une plateforme d'apprentissage gamifiée avec éditeur de code intégré.
+    - Conception d'une API REST avec authentification JWT et gestion des droits d'accès.
+    - Implémentation d'un système de quêtes, de niveaux et de progression persistante.
   ],
 )
 
+
 #project(
-  name: "ML Pipeline Optimizer",
-  technologies: ("Python", "TensorFlow", "Docker", "Kubernetes"),
-  repo-url: "https://github.com/wallflower24/ml-optimizer",
+  name: "PHP E-Commerce",
+  technologies: ("PHP", "MySQL", "PDO", "HTML", "CSS"),
+  live-url: "https://guireg.alwaysdata.net",
+  repo-url: "https://github.com/guiiireg/php-e-commerce",
   details: [
-    - Automated hyperparameter tuning framework reducing model training time by 45%
-    - Containerized deployment pipeline supporting distributed training across GPU clusters
-    - Open-sourced with 500+ stars and adopted by 3 research labs
+    - Développement d'une boutique en ligne avec catalogue, recherche et panier persistant.
+    - Implémentation de transactions SQL pour gérer les stocks et les paiements simulés.
+    - Conception d'un back-office avec gestion des utilisateurs, articles et factures.
   ],
 )
 
