@@ -30,62 +30,37 @@
   )
 )
 
-== Experience
+== Expériences Professionnelles
 #exp(
-  role: "Software Engineer",
-  date: "Jun 2025 - Present",
-  organization: "Stripe",
-  location: "San Francisco, CA",
+  role: "Créateur de contenu",
+  date: "Février 2026 - En cours",
+  organization: "YouTube",
+  location: "Nantes, FR",
   details: [
-    - Led migration of legacy authentication system to OAuth 2.0, improving security for 2M+ merchants
-    - Reduced API latency by 25% through implementing Redis caching layer and query optimization
-    - Mentored 2 new engineers and conducted technical interviews for backend engineering candidates
+    - Création d'applications devant une *communauté de 120* développeurs.
+    - *Analyse* et création de contenu à portée internatonale.
   ]
 )
 
 #exp(
-  role: "Software Engineering Intern",
-  date: "Jun 2024 - Aug 2024",
-  organization: "Meta",
-  location: "Menlo Park, CA",
+  role: "Stagiaire Automatisation n8n",
+  date: "Novembre 2025 - Février 2026",
+  organization: "Florent Tatin (Freelance)",
+  location: "Nantes, FR",
   details: [
-    - Developed real-time notification system serving 50M+ daily active users using React and GraphQL
-    - Optimized database queries reducing average response time by 40% through indexing and caching strategies
-    - Collaborated with cross-functional team of 8 engineers to ship 3 major features to production
+    - Développement de workflows d'automatisation n8n pour des clients.
+    - Collaboration avec des clients pour répondre à des besoins concrets.
   ],
 )
 
-#exp(
-  role: "Research Assistant",
-  date: "Jan 2024 - Present",
-  organization: "Stanford AI Lab",
-  location: "Stanford, CA",
-  details: [
-    - Conducted research on large language model efficiency under Prof. Jane Smith
-    - Implemented novel pruning techniques reducing model size by 30% while maintaining 95% accuracy
-    - Co-authored paper submitted to NeurIPS 2025 on attention mechanism optimization
-  ],
-)
-
-#exp(
-  role: "Software Engineering Intern",
-  date: "May 2022 - Aug 2022",
-  organization: "Amazon",
-  location: "Seattle, WA",
-  details: [
-    - Built internal dashboard for monitoring AWS Lambda performance metrics using TypeScript and React
-    - Integrated with CloudWatch API to provide real-time insights for 200+ microservices
-    - Reduced manual monitoring time by 60% through automated alerting system
-  ],
-)
-
-== Skills
+== Compétences
 #pad(
   top: 0.15em,
   [
-    *Languages:* Python, JavaScript/TypeScript, Java, C++, SQL, Go \
-    *Frameworks/Libraries:* React, Node.js, Express, Django, Flask, TensorFlow, PyTorch, pandas \
-    *Tools/Databases/Platforms:* Git, Docker, Kubernetes, AWS, MongoDB, PostgreSQL, Redis, GraphQL \
+    *Languages:* JavaScript, Typescript, HTML, CSS, Java, C++, Python \
+    *Frameworks/Libraries:* React, Node.js, Tailwind, Next.js \
+    *Tools/Databases/Platforms:* Git & GitHub, Docker, Linux, Figma, SQLite, MySQL, PostgreSQL \
+    *Soft Skills:* Autonomie, Rigoureux, Collaboration, Esprit d'équipe \
   ]
 )
 
