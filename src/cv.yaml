@@ -197,7 +197,7 @@ projects:
       - Séparation de la logique applicative, du routage et de l'intégration Discord.
       - Automatisation des tests et des contrôles de qualité via une pipeline CI.
 
-        - id: ymma
+  - id: ymma
     name: Ymmo
     start: "2026-04"
     end: "2026-07"
@@ -262,7 +262,7 @@ projects:
       - Conception d'un catalogue interactif de commandes organisé par catégories.
       - Création de composants réutilisables et d'animations pour enrichir la navigation.
 
-        - id: citydrive-manager
+  - id: citydrive-manager
     name: CityDrive Manager
     start: "2026-04"
     end: "2026-08"
