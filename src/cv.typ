@@ -29,7 +29,7 @@
    ("mailto:" + email, email),
    (github, "github.com/guiiireg"),
    (linkedin, "linkedin.com/in/guireg-nael"),
-   (personal-site, "guireg.me"),
+   (personal-site, "guireg.fr"),
   )
 )
 
