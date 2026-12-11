@@ -37,6 +37,14 @@
   #text(size: 14pt, weight: "bold")[#job-title]
 ]
 
+== Profil
+#pad(
+  top: 0.15em,
+  [
+    Étudiant en 3ème année de Bachelor Informatique à Ynov Nantes spécialisé en développement full-stack avec une préférence pour le back-end et les architecture. Je recherche un stage d'une durée de 3 mois minimum pour contribuer au développement de vos applications, disponible dès maintenant.
+  ]
+)
+
 == Expériences Professionnelles
 #exp(
   role: "Créateur de contenu",
@@ -106,4 +114,3 @@
   institution: "Ynov",
   location: "Nantes, FR",
 )
-
