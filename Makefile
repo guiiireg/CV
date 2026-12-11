@@ -24,7 +24,7 @@ endif
 
 COMPOSE := docker compose -f deploy/compose.yaml
 
-.PHONY: public private all all-private tags clean check check-private check-all image up down logs status
+.PHONY: public private all all-private tags clean check check-private check-all image up down logs status smoke
 
 image: check-all
 	rm -rf -- $(DIST)/image-context
@@ -79,3 +79,6 @@ logs:
 
 status:
 	$(COMPOSE) ps
+
+smoke: up
+	./scripts/smoke-test.sh
