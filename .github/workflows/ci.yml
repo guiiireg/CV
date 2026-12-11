@@ -74,3 +74,70 @@ jobs:
             !dist/*-private.pdf
           if-no-files-found: error
           retention-days: 7
+
+  container-test:
+    needs: build-and-check
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: amd64
+            runner: ubuntu-24.04
+          - arch: arm64
+            runner: ubuntu-24.04-arm
+
+    runs-on: ${{ matrix.runner }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Download validated resumes
+        uses: actions/download-artifact@v8
+        with:
+          name: public-resumes
+          path: dist/
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+
+      - name: Build container image
+        run: make image-from-pdfs
+
+      - name: Scan container vulnerabilities
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          version: v0.77.0
+          image-ref: cv:local
+          scanners: vuln
+          format: json
+          output: trivy-report.json
+          severity: HIGH,CRITICAL
+          ignore-unfixed: false
+          exit-code: "1"
+
+      - name: Upload security report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: trivy-report-${{ matrix.arch }}
+          path: trivy-report.json
+          if-no-files-found: warn
+
+      - name: Start container
+        run: docker compose -f deploy/compose.yaml up -d --wait --wait-timeout 60
+
+      - name: Run HTTP smoke tests
+        run: ./scripts/smoke-test.sh
+
+      - name: Display container logs
+        if: failure()
+        run: docker compose -f deploy/compose.yaml logs --no-color
+
+      - name: Cleanup
+        if: always()
+        run: docker compose -f deploy/compose.yaml down
