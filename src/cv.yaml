@@ -196,3 +196,68 @@ projects:
       - Développement d'un bot Discord intégrant des commandes interactives et modulaires.
       - Séparation de la logique applicative, du routage et de l'intégration Discord.
       - Automatisation des tests et des contrôles de qualité via une pipeline CI.
+
+        - id: ymma
+    name: Ymmo
+    start: "2026-04"
+    end: "2026-07"
+    repo: https://github.com/guiiireg/ymma
+    visibility: private
+    technologies: [Java, Spring Boot, React, MySQL, SCSS, Docker]
+    tags: [fullstack, backend, frontend, java, react]
+    bullets:
+      - Contribution au développement d'une plateforme de gestion immobilière collaborative.
+      - Développement d'interfaces de gestion des transactions, mandats et visites.
+      - Conception de tableaux de bord clients et administrateurs avec composants modulaires.
+
+  - id: forum
+    name: Forum
+    start: "2025-04"
+    end: "2025-06"
+    repo: https://github.com/guiiireg/forum
+    visibility: private
+    technologies: [JavaScript, Node.js, Express, SQLite, JWT, Docker]
+    tags: [fullstack, backend, javascript, nodejs]
+    bullets:
+      - Développement collaboratif d'un forum avec publications, commentaires et votes.
+      - Implémentation de fonctionnalités d'authentification et de gestion des publications.
+      - Refactorisation des modules JavaScript et optimisation de la structure CSS.
+
+  - id: exon-discord
+    name: Exon Discord
+    start: "2026-05"
+    end: "2026-05"
+    repo: https://github.com/guiiireg/exon-discord
+    visibility: private
+    technologies: [Java, Spring Boot, React, PostgreSQL, WebSocket, Docker]
+    tags: [fullstack, backend, frontend, java, react]
+    bullets:
+      - Développement d'une application de messagerie instantanée avec WebSocket et STOMP.
+      - Conception d'une API REST avec authentification JWT et contrôle des accès.
+      - Implémentation d'une interface React pour gérer les espaces et salons de discussion.
+
+  - id: advanced-sql
+    name: GalaxiEat
+    start: "2025-12"
+    end: "2025-12"
+    repo: https://github.com/guiiireg/advanced-sql
+    visibility: private
+    technologies: [JavaScript, Node.js, Express, MySQL, HTML, CSS]
+    tags: [fullstack, backend, database, javascript, nodejs, sql]
+    bullets:
+      - Développement d'un explorateur web de données relationnelles et de statistiques.
+      - Conception d'une API REST permettant de consulter les tables et leurs structures.
+      - Intégration d'un tableau de bord interactif pour visualiser les données SQL.
+
+  - id: kima-website
+    name: Kima Website
+    start: "2025-11"
+    end: "2025-11"
+    repo: https://github.com/guiiireg/kima-website
+    visibility: private
+    technologies: [Next.js, React, TypeScript, Tailwind CSS, Framer Motion]
+    tags: [frontend, react, typescript, web]
+    bullets:
+      - Développement d'un site de présentation responsive pour un bot Discord.
+      - Conception d'un catalogue interactif de commandes organisé par catégories.
+      - Création de composants réutilisables et d'animations pour enrichir la navigation.
