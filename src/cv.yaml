@@ -75,3 +75,55 @@ experience:
     bullets:
       - Développement de 3 workflows d'automatisation répondant à des besoins métiers.
       - Livraison de solutions auprès de 2 clients et adaptation à leurs besoins.
+
+
+skills:
+  - category: Langages
+    items:
+      - { name: JavaScript, tags: [fullstack, frontend, backend] }
+      - { name: TypeScript, tags: [fullstack, frontend, backend] }
+      - { name: Java, tags: [fullstack, backend, java] }
+      - { name: C, tags: [systems] }
+      - { name: PHP, tags: [fullstack, backend, php] }
+      - { name: Python, tags: [backend] }
+      - { name: HTML, tags: [fullstack, frontend, php] }
+      - { name: CSS, tags: [fullstack, frontend, php] }
+      - { name: SQL, tags: [fullstack, backend, java, php] }
+
+  - category: Frameworks et bibliothèques
+    items:
+      - { name: Angular, tags: [fullstack, frontend] }
+      - { name: Spring Boot, tags: [fullstack, backend, java] }
+      - { name: Spring Security, tags: [backend, java] }
+      - { name: React, tags: [fullstack, frontend] }
+      - { name: Next.js, tags: [fullstack, frontend] }
+      - { name: Tailwind CSS, tags: [fullstack, frontend] }
+      - { name: Node.js, tags: [fullstack, backend] }
+
+  - category: Bases de données
+    items:
+      - { name: PostgreSQL, tags: [fullstack, backend, java] }
+      - { name: MySQL, tags: [fullstack, backend, php] }
+      - { name: SQLite, tags: [backend, systems] }
+
+  - category: Outils
+    items:
+      - { name: Git, tags: [core] }
+      - { name: GitHub Actions, tags: [core] }
+      - { name: Docker, tags: [fullstack, backend, java, php] }
+      - { name: Linux, tags: [core] }
+      - { name: Figma, tags: [frontend, fullstack] }
+      - { name: Make, tags: [systems] }
+
+  - category: Méthodologies
+    items:
+      - { name: Agile, tags: [core] }
+      - { name: Scrum, tags: [core] }
+      - { name: POO, tags: [fullstack, backend, java, php] }
+      - { name: API REST, tags: [fullstack, backend, java, php] }
+      - { name: Clean Code, tags: [core] }
+      - { name: Tests automatisés, tags: [core] }
+
+languages:
+  - { name: Français, level: Natif }
+  - { name: Anglais, level: Technique }
