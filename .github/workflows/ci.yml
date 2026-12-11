@@ -109,6 +109,7 @@ jobs:
         run: make image-from-pdfs
 
       - name: Scan container vulnerabilities
+        id: trivy
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           version: v0.77.0
@@ -119,6 +120,18 @@ jobs:
           severity: HIGH,CRITICAL
           ignore-unfixed: false
           exit-code: "1"
+
+      - name: Display blocking vulnerabilities
+        if: failure() && steps.trivy.outcome == 'failure' && hashFiles('trivy-report.json') != ''
+        shell: bash
+        run: |
+          jq -r '
+            ["SEVERITY", "VULNERABILITY", "PACKAGE", "INSTALLED", "FIXED VERSION"],
+            (.Results[]? | .Vulnerabilities[]? |
+              [.Severity, .VulnerabilityID, .PkgName, .InstalledVersion,
+               (if (.FixedVersion // "") == "" then "Unavailable" else .FixedVersion end)])
+            | @tsv
+          ' trivy-report.json
 
       - name: Upload security report
         if: always()

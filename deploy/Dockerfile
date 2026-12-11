@@ -1,5 +1,7 @@
 FROM nginx:1.30.9-alpine
 
+RUN apk upgrade --no-cache busybox busybox-binsh ssl_client
+
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY *.pdf /usr/share/nginx/html/
 

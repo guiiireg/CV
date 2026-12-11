@@ -41,6 +41,8 @@ jobs:
     permissions:
       contents: read
       packages: write
+      id-token: write
+      attestations: write
 
     steps:
       - name: Checkout repository
@@ -73,14 +75,24 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build and publish multi-platform image
+        id: build
         uses: docker/build-push-action@v7
         with:
           context: dist/image-context
           file: deploy/Dockerfile
           platforms: linux/amd64,linux/arm64
           push: true
+          sbom: true
+          provenance: mode=max
           tags: ghcr.io/guiiireg/cv:${{ github.ref_name }}
           labels: |
             org.opencontainers.image.source=https://github.com/guiiireg/CV
             org.opencontainers.image.revision=${{ github.sha }}
             org.opencontainers.image.version=${{ github.ref_name }}
+
+      - name: Attest container image provenance
+        uses: actions/attest@v4
+        with:
+          subject-name: ghcr.io/guiiireg/cv
+          subject-digest: ${{ steps.build.outputs.digest }}
+          push-to-registry: true
