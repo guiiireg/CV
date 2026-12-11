@@ -24,7 +24,20 @@ endif
 
 COMPOSE := docker compose -f deploy/compose.yaml
 
-.PHONY: public private all all-private tags clean check check-private check-all image up down logs status smoke
+.PHONY: public private all all-private tags clean check check-private check-all image up down logs status smoke image-context image-from-pdfs
+
+image: all
+	$(MAKE) image-from-pdfs
+
+image-from-pdfs: image-context
+	docker buildx build --load -f deploy/Dockerfile -t cv:local $(DIST)/image-context
+
+image-context:
+	./scripts/check-ats.sh $(foreach tag,$(TAGS),$(DIST)/$(NAME)-$(tag).pdf)
+	rm -rf -- $(DIST)/image-context
+	mkdir -p $(DIST)/image-context
+	cp $(foreach tag,$(TAGS),$(DIST)/$(NAME)-$(tag).pdf) $(DIST)/image-context/
+	cp deploy/nginx.conf $(DIST)/image-context/
 
 image: check-all
 	rm -rf -- $(DIST)/image-context
