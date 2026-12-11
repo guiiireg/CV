@@ -39,13 +39,6 @@ image-context:
 	cp $(foreach tag,$(TAGS),$(DIST)/$(NAME)-$(tag).pdf) $(DIST)/image-context/
 	cp deploy/nginx.conf $(DIST)/image-context/
 
-image: check-all
-	rm -rf -- $(DIST)/image-context
-	mkdir -p $(DIST)/image-context
-	cp $(foreach tag,$(TAGS),$(DIST)/$(NAME)-$(tag).pdf) $(DIST)/image-context/
-	cp deploy/nginx.conf $(DIST)/image-context/
-	docker build -f deploy/Dockerfile -t cv:local $(DIST)/image-context
-
 public: | $(DIST)
 	$(TYPST) compile --input variant=$(TAG) --input private=false $(SRC) $(PUBLIC_PDF)
 
