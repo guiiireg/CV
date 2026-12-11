@@ -127,3 +127,72 @@ skills:
 languages:
   - { name: Français, level: Natif }
   - { name: Anglais, level: Technique }
+
+projects:
+  - id: code-quest
+    name: Code Quest
+    start: "2026-07"
+    end: null
+    repo: https://github.com/guiiireg/code-quest
+    demo: https://code-quest-bv1.pages.dev
+    visibility: public
+    technologies: [Java, Spring Boot, Angular, TypeScript, PostgreSQL, Docker]
+    tags: [fullstack, backend, frontend, java]
+    bullets:
+      - Développement d'une plateforme d'apprentissage gamifiée avec éditeur de code intégré.
+      - Conception d'une API REST avec authentification JWT et gestion des droits d'accès.
+      - Implémentation d'un système de quêtes, de niveaux et de progression persistante.
+
+  - id: php-e-commerce
+    name: PHP E-Commerce
+    start: "2026-01"
+    end: "2026-08"
+    repo: https://github.com/guiiireg/php-e-commerce
+    demo: https://guireg.alwaysdata.net
+    visibility: public
+    technologies: [PHP, MySQL, PDO, HTML, CSS]
+    tags: [fullstack, backend, php]
+    bullets:
+      - Développement d'une boutique en ligne avec catalogue, recherche et panier persistant.
+      - Implémentation de transactions SQL pour gérer les stocks et les paiements simulés.
+      - Conception d'un back-office avec gestion des utilisateurs, articles et factures.
+
+  - id: pongsh
+    name: Pongsh
+    start: "2026-11"
+    end: null
+    repo: https://github.com/guiiireg/pongsh
+    visibility: public
+    technologies: [C, Linux, Make, Bash, GitHub Actions]
+    tags: [systems, c, linux]
+    bullets:
+      - Développement d'un shell Unix avec exécution de commandes et gestion de l'environnement.
+      - Implémentation d'une bibliothèque standard personnalisée et des commandes printf et ls.
+      - Automatisation des tests unitaires, des tests d'intégration et des contrôles de code.
+
+  - id: portfolio
+    name: Portfolio
+    start: "2025-10"
+    end: null
+    repo: https://github.com/guiiireg/portfolio
+    demo: https://guireg.fr
+    visibility: public
+    technologies: [HTML, CSS, JavaScript, Vercel]
+    tags: [frontend, javascript, web]
+    bullets:
+      - Développement d'un portfolio responsive en HTML, CSS et JavaScript sans framework.
+      - Conception d'une architecture CSS et JavaScript modulaire facilitant la maintenance.
+      - Intégration de composants interactifs et de principes d'accessibilité numérique.
+
+  - id: exon-bot
+    name: Exon Bot
+    start: "2026-10"
+    end: null
+    repo: https://github.com/guiiireg/exon-bot
+    visibility: public
+    technologies: [JavaScript, Node.js, discord.js, GitHub Actions]
+    tags: [backend, javascript, nodejs]
+    bullets:
+      - Développement d'un bot Discord intégrant des commandes interactives et modulaires.
+      - Séparation de la logique applicative, du routage et de l'intégration Discord.
+      - Automatisation des tests et des contrôles de qualité via une pipeline CI.
